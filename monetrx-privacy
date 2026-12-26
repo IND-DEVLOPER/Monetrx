@@ -1,0 +1,47 @@
+Privacy Policy for Monetrx
+
+Effective Date: December 26, 2026
+Package Name: com.monetrx.app
+Contact Email: Pranabdebnathofficial@gmail.com
+
+1. Overview
+Monetrx ("we," "our," or "us") is an Android creator assistant application that provides video scanning and video enhancement tools. We respect your privacy and are committed to explaining clearly how information is handled when you use the app.
+2. Internet Connectivity Requirement
+Monetrx requires an active internet connection to launch and operate. Connectivity is used to verify app access, deliver and measure advertisements, manage privacy consent, and open external links (such as this Privacy Policy, Terms of Use, support email, or the optional Monetrx Pro listing on Google Play).
+3. Video Processing and Media Access
+
+* On-device processing: Video enhancement and scanning (including resolution scaling, frame rate settings, color/tone presets, and export) are processed locally on your device. Your source videos and exported files are not automatically uploaded to our servers.
+* User-selected files: The app accesses only the video files you explicitly pick using the Android file picker or choose to save/share via MediaStore or FileProvider.
+* Local storage: App preferences (such as your creator niche, virtual coin balance, and rewarded-ad cooldown timer) are stored locally on your device using SharedPreferences.
+
+4. Advertising and Consent (Google AdMob and UMP)
+To keep Monetrx free to use, the app displays ads and lets users unlock tools using in-app coins earned through opt-in rewarded ads.
+
+* Ad formats: Banner ads, frequency-capped interstitial ads, and opt-in rewarded ads (available once every 6 hours).
+* Third-party SDKs: We use Google AdMob (Google Mobile Ads SDK) and the Google User Messaging Platform (UMP) SDK to serve ads and handle privacy consent.
+* Data processed by ad partners: Depending on your region and consent settings, Google and its advertising partners may collect or process the Android Advertising ID, IP address, approximate location, device/app information, ad interaction data, and diagnostics to deliver, measure, cap, and protect against ad fraud.
+* Managing consent: You can review or change your ad consent preferences anytime inside the app under Profile & Info -> Privacy & Ad Consent Settings.
+
+5. Information We Do Not Collect Directly
+
+* Monetrx does not require account registration, login credentials, or payment card information.
+* In-app coins are virtual, non-monetary balances stored locally on your device. They have no cash value and cannot be exchanged or withdrawn.
+
+6. Data Retention and Security
+
+* Local preferences and exported videos remain on your device until you delete the files, clear app data, or uninstall the app.
+* Third-party advertising and consent data is handled according to Google's privacy and retention policies.
+
+7. Children's Privacy
+Monetrx is intended for general creator audiences and is not directed to children under the age required for digital consent in their jurisdiction. If you believe a child has provided personal information through third-party services, please contact us at Pranabdebnathofficial@gmail.com.
+8. Your Rights and Choices
+
+* In-app consent: Manage advertising consent via Profile & Info -> Privacy & Ad Consent Settings.
+* Android ad settings: Reset or restrict ad personalization through your device's Settings -> Privacy / Ads options.
+* Local data control: Delete exported videos from your gallery/storage or clear Monetrx's app data in Android settings.
+
+9. Changes to This Policy
+We may update this Privacy Policy as features, third-party SDKs, or legal requirements change. Any updates will be posted on the hosted policy page with an updated Effective Date.
+10. Contact Us
+If you have questions about this Privacy Policy or need support, contact us at:
+Email: Pranabdebnathofficial@gmail.com
